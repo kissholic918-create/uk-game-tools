@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>월정액·배틀패스 효율 계산기 — 재화당 원가(원/개)·절감률 비교 | 욱컴퍼니</title><meta name="description" content="일반 충전·월정액·배틀패스의 가격과 재화를 넣으면 재화당 원가(원/개)와 절감률, 하루당 비용, 월정액 손익분기 일수를 비교합니다. 무료 계산기."><meta name="keywords" content="배틀패스 효율, 월정액 효율, 재화당 원가, 게임 과금 계산, 가성비 계산, 패스 손익분기"><meta name="author" content="욱컴퍼니"><meta name="robots" content="index, follow">
+<link rel="canonical" href="https://uk-game-tools.pages.dev/game-pass-efficiency"><meta property="og:type" content="article"><meta property="og:site_name" content="욱컴퍼니"><meta property="og:title" content="월정액·배틀패스 효율 계산기 — 재화당 원가(원/개)·절감률 비교 | 욱컴퍼니"><meta property="og:description" content="일반 충전·월정액·배틀패스의 가격과 재화를 넣으면 재화당 원가(원/개)와 절감률, 하루당 비용, 월정액 손익분기 일수를 비교합니다. 무료 계산기."><meta property="og:url" content="https://uk-game-tools.pages.dev/game-pass-efficiency"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="https://uk-game-tools.pages.dev/og-default.png"><meta property="og:image:alt" content="월정액·배틀패스 효율 계산기 — 재화당 원가(원/개)·절감률 비교 | 욱컴퍼니"><meta property="article:modified_time" content="2026-12-20">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="월정액·배틀패스 효율 계산기 — 재화당 원가(원/개)·절감률 비교 | 욱컴퍼니"><meta name="twitter:description" content="일반 충전·월정액·배틀패스의 가격과 재화를 넣으면 재화당 원가(원/개)와 절감률, 하루당 비용, 월정액 손익분기 일수를 비교합니다. 무료 계산기."><meta name="twitter:image" content="https://uk-game-tools.pages.dev/og-default.png"><meta name="theme-color" content="#113c32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M7M55C7SWH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-M7M55C7SWH');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1646680746582409" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "월정액·배틀패스 효율(재화당 원가) 계산기", "url": "https://uk-game-tools.pages.dev/game-pass-efficiency", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "description": "일반 충전·월정액·배틀패스의 재화당 원가와 절감률, 하루당 비용, 손익분기 일수를 비교하는 무료 도구", "author": {"@type": "Organization", "name": "욱컴퍼니"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "재화당 원가(원/개)는 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "그 상품의 가격을 실제로 받는 총 재화로 나눈 값입니다. 월정액은 즉시 지급 재화에 (일일 지급 재화 × 지급 일수)를 더하고, 배틀패스는 즉시 지급 재화에 레벨 누적 보상을 더합니다. 일반 충전의 원/개와 비교해 절감률을 냅니다."}}, {"@type": "Question", "name": "월정액은 며칠 받으면 일반 충전보다 이득인가요?", "acceptedAnswer": {"@type": "Answer", "text": "일반 충전 단가를 기준으로 누적 가치가 월 가격을 넘어서는 날을 계산합니다. 월 가격 ÷ (일일 지급 재화 × 일반 충전 단가)를 올림한 일수입니다. 그 전에 끊으면 일반 충전보다 손해일 수 있습니다."}}, {"@type": "Question", "name": "배틀패스 누적 재화는 다 받을 수 있는 건가요?", "acceptedAnswer": {"@type": "Answer", "text": "레벨·기간 안에 보상을 모두 받았을 때 기준입니다. 끝까지 완료하지 못할 것 같으면 '끝까지 완료'를 해제하고 즉시 지급 재화만으로 계산하세요. 완료가 어려운 패스는 누적 재화를 빼고 비교하는 편이 정확합니다."}}, {"@type": "Question", "name": "월정액·배틀패스 가격은 어디서 확인하나요?", "acceptedAnswer": {"@type": "Answer", "text": "각 게임의 상점·공식 홈페이지·스토어 상품 페이지에 표시된 가격과 구성이 기준입니다. 첫 충전 보너스·기간 한정 할인은 따로 계산하세요. 이 계산기는 가격을 추정하지 않고 입력값만 계산합니다."}}, {"@type": "Question", "name": "패키지·첫 충전 보너스도 비교할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. '일반 충전' 칸에 비교할 상품의 가격과 총 재화(보너스 포함)를 넣으면 그 상품이 기준 단가가 되고, 월정액·배틀패스와 비교됩니다. 보너스가 붙은 회차는 따로 넣어 계산하세요."}}, {"@type": "Question", "name": "같은 재화라도 유료·무료 재화가 다르면요?", "acceptedAnswer": {"@type": "Answer", "text": "무료 재화와 유료 재화가 구분되는 게임은 유료 재화로만 받을 수 있는 혜택이 따로 있을 수 있습니다. 이 계산기는 두 재화를 같은 단위로 보고 합산하므로, 유료 재화만으로 푼다고 생각되는 금액과 다를 수 있습니다."}}]}</script>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;background:#fbf7ec;color:#1e2a26;line-height:1.7} a{color:#1a5748}.wrap{max-width:900px;margin:0 auto;padding:0 16px 64px}header.top{background:#113c32;color:#fff;padding:13px 16px;position:sticky;top:0;z-index:20}.top-in{max-width:900px;margin:0 auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.logo{color:#fff;font-weight:900;text-decoration:none}.logo span{color:#d9a441}.top nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.85rem}.top nav a{color:#e8f0ec;text-decoration:none}.hero{background:linear-gradient(150deg,#113c32 55%,#1a5748);color:#fff;border-radius:0 0 24px 24px;padding:36px 24px 30px;margin:0 -16px 18px}.eyebrow{display:inline-block;background:rgba(217,164,65,.18);color:#f3e3bd;border:1px solid rgba(217,164,65,.55);padding:3px 11px;border-radius:999px;font-size:.8rem;font-weight:800}h1{font-size:2rem;line-height:1.28;letter-spacing:-.03em;margin:12px 0}h1 em{color:#d9a441;font-style:normal}.hero p{color:#dce8e1}.answer{background:#fff;color:#113c32;border-radius:14px;padding:16px 18px;margin:18px 0 4px;border-left:6px solid #d9a441}.answer b.big{font-size:1.25rem}.btn{display:inline-block;padding:11px 18px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:.95rem;font-family:inherit}.btn-gold{background:#d9a441;color:#231a05}.btn-ghost{border:1px solid rgba(255,255,255,.55);color:#fff;background:transparent}.btn-green{background:#113c32;color:#fff}.btn-line{background:#fff;color:#113c32;border:1.5px solid #113c32}.btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.chip{background:#fff;border:1px solid #e5dcc4;border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:700;color:#113c32;text-decoration:none;cursor:pointer;font-family:inherit}.chip.on{background:#113c32;color:#fff}section.card{background:#fff;border:1px solid #ece3cd;border-radius:18px;padding:24px;margin:18px 0;box-shadow:0 2px 10px rgba(17,60,50,.05)}section.card h2{margin:0 0 6px;font-size:1.35rem;color:#113c32}section.card h3{margin:20px 0 6px;color:#113c32}.sub{color:#5f6f68;font-size:.93rem}.tag{display:inline-block;font-size:.75rem;font-weight:800;color:#fff;background:#113c32;border-radius:999px;padding:2px 10px}.tag.gold{background:#d9a441;color:#3a2a08}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.55rem}section.card{padding:18px}}label{display:block;font-weight:700;margin:12px 0 6px;color:#113c32}select,input{width:100%;padding:12px;font-size:1rem;border:1.5px solid #d8cfb4;border-radius:12px;font-family:inherit;background:#fff}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}@media(max-width:640px){.kpis{grid-template-columns:1fr}}.kpi{background:#f3efe0;border-radius:14px;padding:14px}.kpi small{display:block;color:#5f6f68}.kpi b{font-size:1.35rem;color:#113c32}.result{background:#113c32;color:#fff;border-radius:16px;padding:18px;margin:16px 0}.result b{color:#f3e3bd}table{width:100%;border-collapse:collapse;font-size:.93rem;margin:12px 0}th,td{border-bottom:1px solid #ece3cd;padding:9px 8px;text-align:left}th{background:#113c32;color:#fff}.scroll{overflow-x:auto}.note{background:#fff8e6;border:1px solid #ecd9a8;border-radius:12px;padding:12px 14px;font-size:.92rem}.bar{height:12px;background:#eee5cc;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#113c32,#d9a441);transition:width .3s}.check{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #f0e8d2}.check input{width:auto;margin-top:5px}details{border:1px solid #ece3cd;border-radius:12px;padding:12px 16px;margin:10px 0;background:#fffdf6}summary{font-weight:800;color:#113c32;cursor:pointer}.svgbox{background:#f7f3e6;border-radius:16px;padding:14px;margin:14px 0}.svgbox figcaption{font-size:.88rem;color:#5f6f68}footer{color:#5f6f68;font-size:.88rem;margin-top:28px}.links a{display:inline-block;margin:4px 6px 4px 0;background:#fff;border:1px solid #e5dcc4;border-radius:999px;padding:6px 12px;text-decoration:none;font-weight:700;font-size:.88rem}</style><style>.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media(max-width:640px){.g3{grid-template-columns:1fr}}.kpi b{display:block;font-size:1.3rem}.kpi small{display:block;color:#5f6f68}.rowlab{font-weight:800;color:#113c32;margin:14px 0 4px}.sub2{font-size:.85rem;color:#5f6f68}.big2{font-size:1.5rem;font-weight:900;color:#113c32}</style></head><body><header style="position:sticky;top:0;z-index:20;background:rgba(250,247,239,.97);border-bottom:2px solid #d9a441"><div style="max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:16px;flex-wrap:wrap"><a href="/" style="display:flex;align-items:center;gap:10px;font-weight:900;color:#113c32;text-decoration:none;font-size:19px"><img src="/logo.png" alt="욱컴퍼니 로고" width="38" height="38" style="border-radius:10px"><span>욱컴퍼니<small style="display:block;font-size:12px;color:#8a6d2f;font-weight:700">모바일게임 도구</small></span></a><nav style="margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-weight:700;font-size:14.5px"><a href="/game-gacha-probability" style="text-decoration:none;color:#1d2422">가챠 확률</a><a href="/game-pity-calculator" style="text-decoration:none;color:#1d2422">천장 계산</a><a href="/game-free-vs-paid" style="text-decoration:none;color:#1d2422">과금 판단</a><a href="/game-pass-efficiency" style="text-decoration:none;color:#1d2422">패스 효율</a><a href="/game-account-security" style="text-decoration:none;color:#1d2422">계정 보안</a></nav></div></header>
+<div class="wrap"><section class="hero"><span class="eyebrow">모바일게임 · 과금 효율 비교 · 기준일 2026-12-20</span>
+<h1>월정액·배틀패스, <em>재화당 원가</em>로 비교하세요</h1><p>가격만 보면 비싼 월정액이 재화당으로는 더 쌀 수 있습니다. 일반 충전·월정액·배틀패스의 가격과 재화를 넣으면 원/개와 절감률을 바로 비교해 줍니다.</p>
+<div class="answer"><b class="big">답 먼저: 일반 충전 100,000원에 10,000개(10원/개)일 때, 월정액 9,900원·즉시 1,000개·일일 100개×30일이면 총 4,000개로 2.48원/개, 절감률 75.3%입니다.</b><br><span class="sub">입력값은 저장·전송되지 않습니다. 이 기기 안에서만 계산합니다(즐겨찾기·최근 본 목록만 이 브라우저에 저장).</span></div>
+<div class="btns"><button class="btn btn-gold" id="ttsBtn" type="button">🔊 핵심만 듣기</button><button class="btn btn-ghost" id="shareBtn" type="button">공유하기</button><button class="btn btn-ghost" id="favBtn" type="button">☆ 즐겨찾기</button></div><p id="msg" role="status"></p></section>
+<nav class="chips" aria-label="바로가기"><a class="chip" href="#today3">할 일 3가지</a><a class="chip" href="#tool">효율 계산기</a><a class="chip" href="#how">계산식</a><a class="chip" href="#faq">FAQ</a><a class="chip" href="#src">출처</a></nav>
+
+<section class="card" id="today3"><h2>과금 전에 할 일 딱 3가지</h2><ol>
+<li><b>일반 충전 단가 확인</b> — 내가 실제로 사는 충전 상품의 가격과 재화 수를 적기(첫 충전 보너스는 따로).</li>
+<li><b>총 재화로 비교</b> — 월정액은 즉시+일일×일수, 배틀패스는 즉시+누적(완료 시)으로 합계를 내기.</li>
+<li><b>완료 가능성 먼저</b> — 배틀패스를 끝까지 못 할 것 같으면 누적 재화를 빼고 계산하기.</li>
+</ol></section>
+
+<section class="card" id="tool"><h2>월정액·배틀패스 효율(재화당 원가) 계산기</h2>
+<p class="sub">가격을 실제로 받는 재화로 나눠 <b>원/개</b>를 비교합니다. 일반 충전 단가를 기준으로 절감률을 계산합니다.</p>
+<h3>① 일반 충전 (기준 단가)</h3>
+<div class="grid">
+<div><label for="inCash">충전 금액 (원)</label><input type="number" id="inCash" value="100000" min="0" step="100" inputmode="numeric"></div>
+<div><label for="inCashQty">받는 재화 (개)</label><input type="number" id="inCashQty" value="10000" min="0" step="1" inputmode="numeric"></div>
+</div>
+<h3>② 월정액</h3>
+<div class="grid">
+<div><label for="inMonthPrice">월 가격 (원)</label><input type="number" id="inMonthPrice" value="9900" min="0" step="100" inputmode="numeric"></div>
+<div><label for="inMonthNow">즉시 지급 재화 (개)</label><input type="number" id="inMonthNow" value="1000" min="0" step="1" inputmode="numeric"></div>
+<div><label for="inMonthDaily">일일 지급 재화 (개/일)</label><input type="number" id="inMonthDaily" value="100" min="0" step="1" inputmode="numeric"></div>
+<div><label for="inMonthDays">지급 일수 (일)</label><input type="number" id="inMonthDays" value="30" min="1" max="366" step="1" inputmode="numeric"></div>
+</div>
+<h3>③ 배틀패스</h3>
+<div class="grid">
+<div><label for="inPassPrice">패스 가격 (원)</label><input type="number" id="inPassPrice" value="12000" min="0" step="100" inputmode="numeric"></div>
+<div><label for="inPassNow">즉시 지급 재화 (개)</label><input type="number" id="inPassNow" value="500" min="0" step="1" inputmode="numeric"></div>
+<div><label for="inPassCum">누적(레벨 보상) 재화 (개)</label><input type="number" id="inPassCum" value="2500" min="0" step="1" inputmode="numeric"></div>
+<div><label for="inPassDays">진행 기간 (일)</label><input type="number" id="inPassDays" value="30" min="1" max="366" step="1" inputmode="numeric"></div>
+</div>
+<label class="check"><input type="checkbox" id="inPassDone" checked> 배틀패스를 끝까지 완료해 누적 재화를 모두 받는다</label>
+
+<div class="kpis">
+<div class="kpi"><small>일반 충전 단가</small><b id="kBase">-</b></div>
+<div class="kpi"><small>가장 효율 좋은 상품</small><b id="kBest">-</b></div>
+<div class="kpi"><small>최대 절감률</small><b id="kCut">-</b></div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>구분</th><th>총 재화</th><th>재화당 원가</th><th>일반 충전 대비 절감률</th><th>하루당 비용</th><th>일반 충전 대비 절감액</th></tr></thead>
+<tbody id="tbody"></tbody>
+</table></div>
+<div id="bars" class="note"></div>
+<div class="result" id="resultBox"></div>
+</section>
+
+<section class="card" id="how"><h2>계산식</h2>
+<div class="scroll"><table>
+<thead><tr><th>항목</th><th>계산식</th></tr></thead>
+<tbody>
+<tr><td>재화당 원가(원/개)</td><td>상품 가격 ÷ 받는 총 재화</td></tr>
+<tr><td>월정액 총 재화</td><td>즉시 지급 + (일일 지급 × 지급 일수)</td></tr>
+<tr><td>배틀패스 총 재화</td><td>즉시 지급 + 누적 재화(끝까지 완료 시)</td></tr>
+<tr><td>절감률</td><td>(1 − 상품 원가 ÷ 일반 충전 원가) × 100</td></tr>
+<tr><td>월정액 손익분기 일수</td><td>⌈월 가격 ÷ (일일 지급 재화 × 일반 충전 원가)⌉</td></tr>
+</tbody></table></div>
+<p class="sub">절감률이 +면 일반 충전보다 싸고, −면 더 비쌉니다. 참고로 <a href="/game-free-vs-paid">무과금·소과금 과금 판단 계산기</a>, <a href="/game-pity-calculator">가챠 천장 계산기</a>도 함께 보세요.</p>
+</section>
+
+<section class="card" id="faq"><h2>자주 묻는 질문</h2>
+<details><summary>재화당 원가(원/개)는 어떻게 계산하나요?</summary><p>그 상품의 가격을 실제로 받는 총 재화로 나눈 값입니다. 월정액은 즉시 지급 재화에 (일일 지급 재화 × 지급 일수)를 더하고, 배틀패스는 즉시 지급 재화에 레벨 누적 보상을 더합니다. 일반 충전의 원/개와 비교해 절감률을 냅니다.</p></details>
+<details><summary>월정액은 며칠 받으면 일반 충전보다 이득인가요?</summary><p>일반 충전 단가를 기준으로 누적 가치가 월 가격을 넘어서는 날을 계산합니다. 월 가격 ÷ (일일 지급 재화 × 일반 충전 단가)를 올림한 일수입니다. 그 전에 끊으면 일반 충전보다 손해일 수 있습니다.</p></details>
+<details><summary>배틀패스 누적 재화는 다 받을 수 있는 건가요?</summary><p>레벨·기간 안에 보상을 모두 받았을 때 기준입니다. 끝까지 완료하지 못할 것 같으면 '끝까지 완료'를 해제하고 즉시 지급 재화만으로 계산하세요. 완료가 어려운 패스는 누적 재화를 빼고 비교하는 편이 정확합니다.</p></details>
+<details><summary>월정액·배틀패스 가격은 어디서 확인하나요?</summary><p>각 게임의 상점·공식 홈페이지·스토어 상품 페이지에 표시된 가격과 구성이 기준입니다. 첫 충전 보너스·기간 한정 할인은 따로 계산하세요. 이 계산기는 가격을 추정하지 않고 입력값만 계산합니다.</p></details>
+<details><summary>패키지·첫 충전 보너스도 비교할 수 있나요?</summary><p>네. '일반 충전' 칸에 비교할 상품의 가격과 총 재화(보너스 포함)를 넣으면 그 상품이 기준 단가가 되고, 월정액·배틀패스와 비교됩니다. 보너스가 붙은 회차는 따로 넣어 계산하세요.</p></details>
+<details><summary>같은 재화라도 유료·무료 재화가 다르면요?</summary><p>무료 재화와 유료 재화가 구분되는 게임은 유료 재화로만 받을 수 있는 혜택이 따로 있을 수 있습니다. 이 계산기는 두 재화를 같은 단위로 보고 합산하므로, 유료 재화만으로 푼다고 생각되는 금액과 다를 수 있습니다.</p></details>
+
+</section>
+
+<section class="card" id="src"><h2>출처와 기준</h2>
+<ul>
+<li>가격·구성은 각 게임 공식 상점·스토어 상품 페이지에서 확인한 값을 입력합니다(이 페이지는 특정 게임 가격을 싣지 않습니다).</li>
+<li>원/개·절감률은 입력값 기준의 단순 비교이며, 유료·무료 재화 구분, 기간 한정 할인, 확률형 아이템 가치는 반영하지 않습니다.</li>
+</ul>
+<p class="sub">기준일 2026-12-20. 계산 결과는 참고값입니다.</p>
+</section>
+
+</div><footer><div class="wrap" style="max-width:1120px;margin:0 auto;padding:18px"><p><b>욱컴퍼니 모바일게임 도구</b> · 가챠 확률·과금 판단·계정 보안</p><p><a href="/game-gacha-probability">가챠 확률</a> · <a href="/game-pity-calculator">천장 계산</a> · <a href="/game-free-vs-paid">과금 판단</a> · <a href="/game-pass-efficiency">패스 효율</a> · <a href="/game-currency-fee">환율·수수료</a> · <a href="/game-edpi-converter">eDPI 변환</a> · <a href="/game-account-security">계정 보안</a> · <a href="/about">소개</a> · <a href="/privacy">개인정보처리방침</a></p><p class="small">일반 정보이며, 실제 금액·기준·운영 정보는 회사·플랫폼·시설 정책에 따라 다를 수 있으니 적용 전 공식 안내를 확인하세요. 입력값은 서버로 전송·저장되지 않습니다.</p><p id="recent" class="sub"></p></div><p style="font-size:13.4px;margin-top:10px"><a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a> · <a href="/terms">이용약관</a> · <a href="/contact">문의</a></p></footer>
+<script>const $=id=>document.getElementById(id);
+try{const r=JSON.parse(localStorage.getItem('uk-recent')||'[]').filter(x=>x.u!==location.pathname&&['game-pity-calculator', 'game-pass-efficiency', 'game-currency-fee', 'game-edpi-converter', 'game-gacha-probability', 'game-free-vs-paid', 'game-refund-check', 'game-nickname', 'game-2fa-setup', 'game-account-security', 'game-account-recovery', 'game-cloud-save', 'game-lag-fix', 'mobile-game'].includes(x.u));r.unshift({u:location.pathname,t:document.title});localStorage.setItem('uk-recent',JSON.stringify(r.slice(0,5)));const o=r.slice(1,4);if(o.length&&$('recent'))$('recent').innerHTML='최근 본 도구: '+o.map(x=>'<a href="'+x.u+'">'+x.t.split('—')[0].split('|')[0]+'</a>').join(' · ');}catch(e){}
+try{$('favBtn').onclick=()=>{const f=JSON.parse(localStorage.getItem('uk-fav')||'[]');const i=f.indexOf(location.pathname);if(i>=0){f.splice(i,1);$('msg').textContent='즐겨찾기에서 뺐습니다.';$('favBtn').textContent='☆ 즐겨찾기';}else{f.push(location.pathname);$('msg').textContent='즐겨찾기에 넣었습니다.';$('favBtn').textContent='★ 즐겨찾기됨';}localStorage.setItem('uk-fav',JSON.stringify(f));};if(JSON.parse(localStorage.getItem('uk-fav')||'[]').includes(location.pathname))$('favBtn').textContent='★ 즐겨찾기됨';}catch(e){}
+try{$('shareBtn').onclick=async()=>{const d={title:document.title,text:document.querySelector('meta[name=description]').content,url:location.href};try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(d.title+' '+d.url);$('msg').textContent='링크를 복사했습니다.';}}catch(e){}};}catch(e){}
+try{$('ttsBtn').onclick=()=>{if(!('speechSynthesis' in window)){$('msg').textContent='이 브라우저는 음성 읽기를 지원하지 않습니다.';return;}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(document.querySelector('.answer .big').textContent+' '+document.querySelector('#today3').textContent);u.lang='ko-KR';speechSynthesis.speak(u);};}catch(e){}
+</script>
+<script>
+(function(){
+  const num=id=>{const v=Number($(id).value);return isFinite(v)&&v>=0?v:0;};
+  const comma=n=>{const t=String(Math.round(n));return t.replace(/\B(?=(\d{3})+(?!\d))/g,',');};
+  const fmt=n=>comma(n);
+  const won1=n=> (n>=100? comma(n) : (Math.round(n*100)/100).toString())+'원';
+  function calc(){
+    const cashP=num('inCash'), cashQ=num('inCashQty');
+    const base=cashQ>0? cashP/cashQ : 0;
+    const mNow=num('inMonthNow'), mDaily=num('inMonthDaily'), mDays=Math.max(1,Math.floor(num('inMonthDays'))), mP=num('inMonthPrice');
+    const mQty=mNow+mDaily*mDays;
+    const pP=num('inPassPrice'), pNow=num('inPassNow'), pCum=num('inPassCum'), pDays=Math.max(1,Math.floor(num('inPassDays')));
+    const passDone=$('inPassDone').checked;
+    const pQty=pNow+(passDone?pCum:0);
+    const mUnit=mQty>0?mP/mQty:0, pUnit=pQty>0?pP/pQty:0;
+    $('kBase').textContent=cashQ>0?won1(base)+' / 개':'-';
+    const items=[
+      {name:'일반 충전', qty:cashQ, unit:base, price:cashP, days:0},
+      {name:'월정액', qty:mQty, unit:mUnit, price:mP, days:mDays},
+      {name:'배틀패스'+(passDone?'':' (즉시 지급만)'), qty:pQty, unit:pUnit, price:pP, days:pDays}
+    ];
+    const valid=items.filter(x=>x.qty>0&&x.unit>0);
+    let best=null; valid.forEach(x=>{if(!best||x.unit<best.unit)best=x;});
+    $('kBest').textContent=best?best.name:'-';
+    const maxCut=(base>0&&best)?Math.round((1-best.unit/base)*1000)/10:0;
+    $('kCut').textContent=(base>0&&best)?(maxCut>=0?'+':'')+maxCut+'%':'-';
+    const rows=items.map(function(x){
+      const cut=(base>0&&x.qty>0)?(1-x.unit/base)*100:null;
+      const perDay=x.days>0?(x.price/x.days):null;
+      const save=(base>0&&x.qty>0)?base*x.qty-x.price:null;
+      const cutTxt=cut===null?'-':((cut>=0?'+':'')+(Math.round(cut*10)/10)+'%');
+      return '<tr><td><b>'+x.name+'</b></td><td>'+fmt(x.qty)+'개</td><td>'+won1(x.unit)+'</td><td>'+cutTxt+'</td><td>'+(perDay===null?'-':fmt(perDay)+'원')+'</td><td>'+(save===null?'-':(save>=0?'+':'-')+fmt(Math.abs(save))+'원')+'</td></tr>';
+    });
+    $('tbody').innerHTML=rows.join('');
+    // bars: relative unit cost vs base (longer bar = more expensive)
+    const maxUnit=Math.max.apply(null,items.filter(x=>x.qty>0&&x.unit>0).map(x=>x.unit).concat([base||1]));
+    $('bars').innerHTML='<b>원가 막대(짧을수록 효율 좋음 · 일반 충전 = 100%)</b>'+items.filter(x=>x.qty>0&&x.unit>0).map(function(x){
+      const w=Math.max(4,Math.round(x.unit/maxUnit*100));
+      const rel=base>0?Math.round(x.unit/base*1000)/10:0;
+      return '<div style="margin:8px 0"><div class="sub2">'+x.name+' — '+won1(x.unit)+' (일반 충전의 '+rel+'%)</div><div class="bar"><i style="width:'+w+'%"></i></div></div>';
+    }).join('');
+    // result message
+    let msg='';
+    if(base<=0||mQty<=0&&pQty<=0){ msg='가격·재화 수를 입력하면 비교 결과가 나옵니다.'; }
+    else {
+      const parts=[];
+      if(mQty>0&&base>0){
+        const be=Math.ceil(mP/(mDaily*base));
+        if(mDaily>0) parts.push('월정액은 일일 지급만 기준으로 <b>'+be+'일째</b>부터 일반 충전 누적 가치를 넘어섭니다.');
+        parts.push('월정액 총 재화 '+fmt(mQty)+'개는 일반 충전 단가로 '+fmt(base*mQty)+'원어치입니다.');
+      }
+      if(pQty>0&&base>0){
+        parts.push('배틀패스 총 재화 '+fmt(pQty)+'개는 일반 충전 단가로 '+fmt(base*pQty)+'원어치입니다'+(passDone?'':' (누적 재화 제외)')+'.');
+      }
+      msg=parts.join(' ');
+    }
+    $('resultBox').innerHTML=msg;
+  }
+  ['inCash','inCashQty','inMonthPrice','inMonthNow','inMonthDaily','inMonthDays','inPassPrice','inPassNow','inPassCum','inPassDays'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc);});
+  $('inPassDone').addEventListener('change',calc);
+  calc();
+})();
+</script>
+</body></html>

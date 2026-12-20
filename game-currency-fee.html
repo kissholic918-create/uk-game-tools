@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>인앱 결제 환율·스토어 수수료 비교기 — 해외결제 수수료·웹샵 할인 실결제 원화 | 욱컴퍼니</title><meta name="description" content="USD·JPY·EUR 상품 가격을 입력하면 환율(조정 가능)·해외결제 수수료·웹샵 할인율·스토어 수수료율을 적용해 스토어 인앱 결제와 웹샵 결제의 실결제 원화와 개발자 순수령을 비교합니다."><meta name="keywords" content="인앱 결제 환율 계산, 스토어 수수료 계산, 해외결제 수수료, 웹샵 할인, 달러 결제 원화, 엔화 결제 계산"><meta name="author" content="욱컴퍼니"><meta name="robots" content="index, follow">
+<link rel="canonical" href="https://uk-game-tools.pages.dev/game-currency-fee"><meta property="og:type" content="article"><meta property="og:site_name" content="욱컴퍼니"><meta property="og:title" content="인앱 결제 환율·스토어 수수료 비교기 — 해외결제 수수료·웹샵 할인 실결제 원화 | 욱컴퍼니"><meta property="og:description" content="USD·JPY·EUR 상품 가격을 입력하면 환율(조정 가능)·해외결제 수수료·웹샵 할인율·스토어 수수료율을 적용해 스토어 인앱 결제와 웹샵 결제의 실결제 원화와 개발자 순수령을 비교합니다."><meta property="og:url" content="https://uk-game-tools.pages.dev/game-currency-fee"><meta property="og:locale" content="ko_KR"><meta property="og:image" content="https://uk-game-tools.pages.dev/og-default.png"><meta property="og:image:alt" content="인앱 결제 환율·스토어 수수료 비교기 — 해외결제 수수료·웹샵 할인 실결제 원화 | 욱컴퍼니"><meta property="article:modified_time" content="2026-12-20">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="인앱 결제 환율·스토어 수수료 비교기 — 해외결제 수수료·웹샵 할인 실결제 원화 | 욱컴퍼니"><meta name="twitter:description" content="USD·JPY·EUR 상품 가격을 입력하면 환율(조정 가능)·해외결제 수수료·웹샵 할인율·스토어 수수료율을 적용해 스토어 인앱 결제와 웹샵 결제의 실결제 원화와 개발자 순수령을 비교합니다."><meta name="twitter:image" content="https://uk-game-tools.pages.dev/og-default.png"><meta name="theme-color" content="#113c32">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-M7M55C7SWH"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-M7M55C7SWH');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1646680746582409" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "인앱 결제 환율·스토어 수수료 비교기", "url": "https://uk-game-tools.pages.dev/game-currency-fee", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "description": "외화 상품 가격에 환율·해외결제 수수료·웹샵 할인율·스토어 수수료율을 적용해 실결제 원화와 개발자 순수령을 비교하는 무료 도구", "author": {"@type": "Organization", "name": "욱컴퍼니"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "해외결제 수수료는 어떻게 붙나요?", "acceptedAnswer": {"@type": "Answer", "text": "카드로 해외 가맹점(외화 결제)을 이용하면 국제브랜드 수수료와 카드사 해외이용 수수료가 환율에 더해지는 구조가 일반적입니다. 카드사·상품마다 비율과 환율 우대 조건이 달라서 여기서는 입력한 수수료율을 단순 적용한 참고값만 보여 줍니다."}}, {"@type": "Question", "name": "스토어 수수료율은 얼마를 넣어야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "앱스토어·구글플레이 인앱 결제 수수료는 보통 30%가 기본이고, 소규모 개발자 프로그램 등 조건에 따라 15% 등이 적용됩니다. 실제 적용 비율과 자격 요건은 각 스토어의 공식 정책을 확인해 입력하세요. 이 계산기에는 30%·15%·0% 프리셋만 있습니다."}}, {"@type": "Question", "name": "웹샵 할인율은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "게임사가 스토어 밖 자체 결제(웹샵)에서 정하는 할인율입니다. 스토어 수수료를 아끼는 대신 할인으로 이용자에게 돌려주는 경우가 많지만, 할인율과 결제 수단·수수료 조건은 게임사마다 다르므로 공식 웹샵 안내를 확인하세요."}}, {"@type": "Question", "name": "환율은 어떤 값을 넣어야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 계산기의 환율은 예시값일 뿐 실시간 시세가 아닙니다. 결제 전 카드사·은행이 고시한 환율(결제 예정 금액 확인 화면)을 넣으면 실제에 가까워집니다. 통화마다 '원/1단위' 기준입니다(JPY는 100엔이 아니라 1엔 기준)."}}, {"@type": "Question", "name": "스토어 결제와 웹샵 결제 중 무엇이 유리한가요?", "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 같은 외화 가격을 기준으로 스토어 인앱 결제와 웹샵(할인 적용) 결제의 실결제 원화를 비교합니다. 사용자 부담만 보면 할인 폭이 큰 쪽이, 개발자 수령까지 보면 수수료율이 낮은 쪽이 유리할 수 있습니다. 게임 이용약관상 결제 경로의 적법성은 게임사 공식 안내를 따르세요."}}]}</script>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;background:#fbf7ec;color:#1e2a26;line-height:1.7} a{color:#1a5748}.wrap{max-width:900px;margin:0 auto;padding:0 16px 64px}header.top{background:#113c32;color:#fff;padding:13px 16px;position:sticky;top:0;z-index:20}.top-in{max-width:900px;margin:0 auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.logo{color:#fff;font-weight:900;text-decoration:none}.logo span{color:#d9a441}.top nav{display:flex;gap:12px;flex-wrap:wrap;font-size:.85rem}.top nav a{color:#e8f0ec;text-decoration:none}.hero{background:linear-gradient(150deg,#113c32 55%,#1a5748);color:#fff;border-radius:0 0 24px 24px;padding:36px 24px 30px;margin:0 -16px 18px}.eyebrow{display:inline-block;background:rgba(217,164,65,.18);color:#f3e3bd;border:1px solid rgba(217,164,65,.55);padding:3px 11px;border-radius:999px;font-size:.8rem;font-weight:800}h1{font-size:2rem;line-height:1.28;letter-spacing:-.03em;margin:12px 0}h1 em{color:#d9a441;font-style:normal}.hero p{color:#dce8e1}.answer{background:#fff;color:#113c32;border-radius:14px;padding:16px 18px;margin:18px 0 4px;border-left:6px solid #d9a441}.answer b.big{font-size:1.25rem}.btn{display:inline-block;padding:11px 18px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:.95rem;font-family:inherit}.btn-gold{background:#d9a441;color:#231a05}.btn-ghost{border:1px solid rgba(255,255,255,.55);color:#fff;background:transparent}.btn-green{background:#113c32;color:#fff}.btn-line{background:#fff;color:#113c32;border:1.5px solid #113c32}.btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.chip{background:#fff;border:1px solid #e5dcc4;border-radius:999px;padding:7px 14px;font-size:.88rem;font-weight:700;color:#113c32;text-decoration:none;cursor:pointer;font-family:inherit}.chip.on{background:#113c32;color:#fff}section.card{background:#fff;border:1px solid #ece3cd;border-radius:18px;padding:24px;margin:18px 0;box-shadow:0 2px 10px rgba(17,60,50,.05)}section.card h2{margin:0 0 6px;font-size:1.35rem;color:#113c32}section.card h3{margin:20px 0 6px;color:#113c32}.sub{color:#5f6f68;font-size:.93rem}.tag{display:inline-block;font-size:.75rem;font-weight:800;color:#fff;background:#113c32;border-radius:999px;padding:2px 10px}.tag.gold{background:#d9a441;color:#3a2a08}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.55rem}section.card{padding:18px}}label{display:block;font-weight:700;margin:12px 0 6px;color:#113c32}select,input{width:100%;padding:12px;font-size:1rem;border:1.5px solid #d8cfb4;border-radius:12px;font-family:inherit;background:#fff}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}@media(max-width:640px){.kpis{grid-template-columns:1fr}}.kpi{background:#f3efe0;border-radius:14px;padding:14px}.kpi small{display:block;color:#5f6f68}.kpi b{font-size:1.35rem;color:#113c32}.result{background:#113c32;color:#fff;border-radius:16px;padding:18px;margin:16px 0}.result b{color:#f3e3bd}table{width:100%;border-collapse:collapse;font-size:.93rem;margin:12px 0}th,td{border-bottom:1px solid #ece3cd;padding:9px 8px;text-align:left}th{background:#113c32;color:#fff}.scroll{overflow-x:auto}.note{background:#fff8e6;border:1px solid #ecd9a8;border-radius:12px;padding:12px 14px;font-size:.92rem}.bar{height:12px;background:#eee5cc;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#113c32,#d9a441);transition:width .3s}.check{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #f0e8d2}.check input{width:auto;margin-top:5px}details{border:1px solid #ece3cd;border-radius:12px;padding:12px 16px;margin:10px 0;background:#fffdf6}summary{font-weight:800;color:#113c32;cursor:pointer}.svgbox{background:#f7f3e6;border-radius:16px;padding:14px;margin:14px 0}.svgbox figcaption{font-size:.88rem;color:#5f6f68}footer{color:#5f6f68;font-size:.88rem;margin-top:28px}.links a{display:inline-block;margin:4px 6px 4px 0;background:#fff;border:1px solid #e5dcc4;border-radius:999px;padding:6px 12px;text-decoration:none;font-weight:700;font-size:.88rem}</style><style>.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}@media(max-width:640px){.g3{grid-template-columns:1fr}}.kpi b{display:block;font-size:1.3rem}.kpi small{display:block;color:#5f6f68}.rowlab{font-weight:800;color:#113c32;margin:14px 0 4px}.sub2{font-size:.85rem;color:#5f6f68}.big2{font-size:1.5rem;font-weight:900;color:#113c32}</style></head><body><header style="position:sticky;top:0;z-index:20;background:rgba(250,247,239,.97);border-bottom:2px solid #d9a441"><div style="max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:16px;flex-wrap:wrap"><a href="/" style="display:flex;align-items:center;gap:10px;font-weight:900;color:#113c32;text-decoration:none;font-size:19px"><img src="/logo.png" alt="욱컴퍼니 로고" width="38" height="38" style="border-radius:10px"><span>욱컴퍼니<small style="display:block;font-size:12px;color:#8a6d2f;font-weight:700">모바일게임 도구</small></span></a><nav style="margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-weight:700;font-size:14.5px"><a href="/game-gacha-probability" style="text-decoration:none;color:#1d2422">가챠 확률</a><a href="/game-pity-calculator" style="text-decoration:none;color:#1d2422">천장 계산</a><a href="/game-free-vs-paid" style="text-decoration:none;color:#1d2422">과금 판단</a><a href="/game-pass-efficiency" style="text-decoration:none;color:#1d2422">패스 효율</a><a href="/game-account-security" style="text-decoration:none;color:#1d2422">계정 보안</a></nav></div></header>
+<div class="wrap"><section class="hero"><span class="eyebrow">모바일게임 · 인앱 결제 비교 · 기준일 2026-12-20</span>
+<h1>달러로 결제하면 <em>원화로</em> 얼마?</h1><p>USD·JPY·EUR 표시 가격에 환율, 해외결제 수수료, 웹샵 할인율, 스토어 수수료율을 적용해 스토어 인앱 결제와 웹샵 결제의 실결제 원화를 나란히 비교합니다.</p>
+<div class="answer"><b class="big">답 먼저: $9.99를 환율 1,400원·해외결제 수수료 1.5%로 계산하면 스토어 인앱 결제 약 14,196원, 웹샵 10% 할인이면 약 12,776원입니다(예시 환율·수수료 기준).</b><br><span class="sub">입력값은 저장·전송되지 않습니다. 이 기기 안에서만 계산합니다(즐겨찾기·최근 본 목록만 이 브라우저에 저장).</span></div>
+<div class="btns"><button class="btn btn-gold" id="ttsBtn" type="button">🔊 핵심만 듣기</button><button class="btn btn-ghost" id="shareBtn" type="button">공유하기</button><button class="btn btn-ghost" id="favBtn" type="button">☆ 즐겨찾기</button></div><p id="msg" role="status"></p></section>
+<nav class="chips" aria-label="바로가기"><a class="chip" href="#today3">할 일 3가지</a><a class="chip" href="#tool">환율·수수료 비교기</a><a class="chip" href="#how">계산식·전제</a><a class="chip" href="#faq">FAQ</a><a class="chip" href="#src">기준</a></nav>
+
+<section class="card" id="today3"><h2>결제 전에 할 일 딱 3가지</h2><ol>
+<li><b>외화 가격 확인</b> — 해외 스토어에 표시된 상품 가격(숫자)을 적기.</li>
+<li><b>환율·수수료 확인</b> — 카드사·은행 환율과 해외결제 수수료율을 확인해 아래에 넣기(기본값은 예시).</li>
+<li><b>웹샵 할인 비교</b> — 공식 웹샵이 있다면 할인율을 확인해 실결제 원화를 나란히 비교하기.</li>
+</ol></section>
+
+<section class="card" id="tool"><h2>인앱 결제 환율·스토어 수수료 비교기</h2>
+<p class="sub">외화 표시 가격을 원화로 환산하고, 해외결제 수수료·웹샵 할인율·스토어 수수료율을 적용해 <b>사용자 실결제 원화와 개발자 순수령</b>을 비교합니다.</p>
+<div class="grid">
+<div><label for="inCur">통화</label><select id="inCur"><option value="USD">USD (미국 달러)</option><option value="JPY">JPY (일본 엔, 1엔 기준)</option><option value="EUR">EUR (유로)</option></select></div>
+<div><label for="inPrice">상품 가격 (외화)</label><input type="number" id="inPrice" value="9.99" min="0" step="0.01" inputmode="decimal"></div>
+<div><label for="inRate">환율 (원 / 1외화) — 예시값, 직접 수정</label><input type="number" id="inRate" value="1400" min="0" step="0.01" inputmode="decimal"></div>
+<div><label for="inCardFee">해외결제 수수료율 (%)</label><input type="number" id="inCardFee" value="1.5" min="0" max="20" step="0.1" inputmode="decimal"></div>
+<div><label for="inStoreFee">스토어 수수료율 (%)</label><input type="number" id="inStoreFee" value="30" min="0" max="100" step="0.5" inputmode="decimal"></div>
+<div><label for="inWebDisc">웹샵 할인율 (%)</label><input type="number" id="inWebDisc" value="10" min="0" max="100" step="0.5" inputmode="decimal"></div>
+</div>
+<div class="chips"><button class="chip preset" type="button" data-fee="30">스토어 수수료 30%</button><button class="chip preset" type="button" data-fee="15">15%</button><button class="chip preset" type="button" data-fee="0">0%</button><button class="chip preset" type="button" data-rate="1400" data-price="9.99" data-cur="USD">USD 예시</button><button class="chip preset" type="button" data-rate="9.0" data-price="1200" data-cur="JPY">JPY 예시</button><button class="chip preset" type="button" data-rate="1600" data-price="9.99" data-cur="EUR">EUR 예시</button></div>
+<p class="sub2">※ 환율과 수수료율은 <b>예시값</b>입니다. 실시간 환율·카드사 수수료가 아니므로 결제 전 공식 고시 값을 직접 넣으세요.</p>
+
+<div class="kpis">
+<div class="kpi"><small>스토어 인앱 결제 실결제액</small><b id="kStore">-</b></div>
+<div class="kpi"><small>웹샵 결제 실결제액 (할인 적용)</small><b id="kWeb">-</b></div>
+<div class="kpi"><small>웹샵 결제 시 절감액</small><b id="kSave">-</b></div>
+</div>
+<div class="scroll"><table>
+<thead><tr><th>결제 경로</th><th>사용자 실결제 원화</th><th>스토어 수수료 몫</th><th>개발자 순수령</th><th>비고</th></tr></thead>
+<tbody id="tbody"></tbody>
+</table></div>
+<h3>스토어 수수료율별 개발자 순수령 (같은 실결제액 기준)</h3>
+<div class="scroll"><table>
+<thead><tr><th>스토어 수수료율</th><th>수수료 몫</th><th>개발자 순수령</th></tr></thead>
+<tbody id="feeRows"></tbody>
+</table></div>
+<div class="result" id="resultBox"></div>
+</section>
+
+<section class="card" id="how"><h2>계산식과 전제</h2>
+<div class="scroll"><table>
+<thead><tr><th>항목</th><th>계산식</th></tr></thead>
+<tbody>
+<tr><td>외화 → 원화 (기본)</td><td>상품 가격 × 환율</td></tr>
+<tr><td>스토어 인앱 결제 실결제액</td><td>상품 가격 × 환율 × (1 + 해외결제 수수료율)</td></tr>
+<tr><td>웹샵 결제 실결제액</td><td>상품 가격 × 환율 × (1 − 웹샵 할인율) × (1 + 해외결제 수수료율)</td></tr>
+<tr><td>개발자 순수령 (스토어)</td><td>스토어 실결제액 × (1 − 스토어 수수료율)</td></tr>
+<tr><td>개발자 순수령 (웹샵)</td><td>웹샵 실결제액 (PG 수수료·세금 별도, 여기서는 제외)</td></tr>
+</tbody></table></div>
+<p class="sub">두 경로 모두 <b>해외 가맹점 외화 결제</b>를 가정해 해외결제 수수료율을 똑같이 적용합니다. 국내 스토어에서 원화로 표시·결제되는 상품은 이 계산과 다릅니다. 스토어 수수료율·해외결제 수수료율은 각 스토어·카드사 공식 정책을 확인하세요. <a href="/game-free-vs-paid">과금 판단 계산기</a>, <a href="/game-pass-efficiency">패스 효율 계산기</a>도 함께 보세요.</p>
+</section>
+
+<section class="card" id="faq"><h2>자주 묻는 질문</h2>
+<details><summary>해외결제 수수료는 어떻게 붙나요?</summary><p>카드로 해외 가맹점(외화 결제)을 이용하면 국제브랜드 수수료와 카드사 해외이용 수수료가 환율에 더해지는 구조가 일반적입니다. 카드사·상품마다 비율과 환율 우대 조건이 달라서 여기서는 입력한 수수료율을 단순 적용한 참고값만 보여 줍니다.</p></details>
+<details><summary>스토어 수수료율은 얼마를 넣어야 하나요?</summary><p>앱스토어·구글플레이 인앱 결제 수수료는 보통 30%가 기본이고, 소규모 개발자 프로그램 등 조건에 따라 15% 등이 적용됩니다. 실제 적용 비율과 자격 요건은 각 스토어의 공식 정책을 확인해 입력하세요. 이 계산기에는 30%·15%·0% 프리셋만 있습니다.</p></details>
+<details><summary>웹샵 할인율은 무엇인가요?</summary><p>게임사가 스토어 밖 자체 결제(웹샵)에서 정하는 할인율입니다. 스토어 수수료를 아끼는 대신 할인으로 이용자에게 돌려주는 경우가 많지만, 할인율과 결제 수단·수수료 조건은 게임사마다 다르므로 공식 웹샵 안내를 확인하세요.</p></details>
+<details><summary>환율은 어떤 값을 넣어야 하나요?</summary><p>이 계산기의 환율은 예시값일 뿐 실시간 시세가 아닙니다. 결제 전 카드사·은행이 고시한 환율(결제 예정 금액 확인 화면)을 넣으면 실제에 가까워집니다. 통화마다 '원/1단위' 기준입니다(JPY는 100엔이 아니라 1엔 기준).</p></details>
+<details><summary>스토어 결제와 웹샵 결제 중 무엇이 유리한가요?</summary><p>이 계산기는 같은 외화 가격을 기준으로 스토어 인앱 결제와 웹샵(할인 적용) 결제의 실결제 원화를 비교합니다. 사용자 부담만 보면 할인 폭이 큰 쪽이, 개발자 수령까지 보면 수수료율이 낮은 쪽이 유리할 수 있습니다. 게임 이용약관상 결제 경로의 적법성은 게임사 공식 안내를 따르세요.</p></details>
+
+</section>
+
+<section class="card" id="src"><h2>기준과 출처</h2>
+<ul>
+<li>환율·해외결제 수수료율·스토어 수수료율·웹샵 할인율은 모두 이용자가 입력하는 값이며, 기본값은 예시입니다.</li>
+<li>스토어 수수료(30% 기본, 조건부 15% 등)와 웹샵 할인은 각 플랫폼·게임사 공식 정책 확인이 필요합니다.</li>
+</ul>
+<p class="sub">기준일 2026-12-20. 계산 결과는 참고값이며 실제 청구 금액은 카드사·스토어·게임사 안내가 우선합니다.</p>
+</section>
+
+</div><footer><div class="wrap" style="max-width:1120px;margin:0 auto;padding:18px"><p><b>욱컴퍼니 모바일게임 도구</b> · 가챠 확률·과금 판단·계정 보안</p><p><a href="/game-gacha-probability">가챠 확률</a> · <a href="/game-pity-calculator">천장 계산</a> · <a href="/game-free-vs-paid">과금 판단</a> · <a href="/game-pass-efficiency">패스 효율</a> · <a href="/game-currency-fee">환율·수수료</a> · <a href="/game-edpi-converter">eDPI 변환</a> · <a href="/game-account-security">계정 보안</a> · <a href="/about">소개</a> · <a href="/privacy">개인정보처리방침</a></p><p class="small">일반 정보이며, 실제 금액·기준·운영 정보는 회사·플랫폼·시설 정책에 따라 다를 수 있으니 적용 전 공식 안내를 확인하세요. 입력값은 서버로 전송·저장되지 않습니다.</p><p id="recent" class="sub"></p></div><p style="font-size:13.4px;margin-top:10px"><a href="/about">사이트 소개</a> · <a href="/privacy">개인정보처리방침</a> · <a href="/terms">이용약관</a> · <a href="/contact">문의</a></p></footer>
+<script>const $=id=>document.getElementById(id);
+try{const r=JSON.parse(localStorage.getItem('uk-recent')||'[]').filter(x=>x.u!==location.pathname&&['game-pity-calculator', 'game-pass-efficiency', 'game-currency-fee', 'game-edpi-converter', 'game-gacha-probability', 'game-free-vs-paid', 'game-refund-check', 'game-nickname', 'game-2fa-setup', 'game-account-security', 'game-account-recovery', 'game-cloud-save', 'game-lag-fix', 'mobile-game'].includes(x.u));r.unshift({u:location.pathname,t:document.title});localStorage.setItem('uk-recent',JSON.stringify(r.slice(0,5)));const o=r.slice(1,4);if(o.length&&$('recent'))$('recent').innerHTML='최근 본 도구: '+o.map(x=>'<a href="'+x.u+'">'+x.t.split('—')[0].split('|')[0]+'</a>').join(' · ');}catch(e){}
+try{$('favBtn').onclick=()=>{const f=JSON.parse(localStorage.getItem('uk-fav')||'[]');const i=f.indexOf(location.pathname);if(i>=0){f.splice(i,1);$('msg').textContent='즐겨찾기에서 뺐습니다.';$('favBtn').textContent='☆ 즐겨찾기';}else{f.push(location.pathname);$('msg').textContent='즐겨찾기에 넣었습니다.';$('favBtn').textContent='★ 즐겨찾기됨';}localStorage.setItem('uk-fav',JSON.stringify(f));};if(JSON.parse(localStorage.getItem('uk-fav')||'[]').includes(location.pathname))$('favBtn').textContent='★ 즐겨찾기됨';}catch(e){}
+try{$('shareBtn').onclick=async()=>{const d={title:document.title,text:document.querySelector('meta[name=description]').content,url:location.href};try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(d.title+' '+d.url);$('msg').textContent='링크를 복사했습니다.';}}catch(e){}};}catch(e){}
+try{$('ttsBtn').onclick=()=>{if(!('speechSynthesis' in window)){$('msg').textContent='이 브라우저는 음성 읽기를 지원하지 않습니다.';return;}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(document.querySelector('.answer .big').textContent+' '+document.querySelector('#today3').textContent);u.lang='ko-KR';speechSynthesis.speak(u);};}catch(e){}
+</script>
+<script>
+(function(){
+  const num=id=>{const v=Number($(id).value);return isFinite(v)?v:0;};
+  const comma=n=>{const t=String(Math.round(n));return t.replace(/\B(?=(\d{3})+(?!\d))/g,',');};
+  const fmt=n=>comma(n)+'원';
+  function calc(){
+    const price=Math.max(0,num('inPrice'));
+    const rate=Math.max(0,num('inRate'));
+    const cardFee=Math.max(0,num('inCardFee'))/100;
+    const storeFee=Math.min(100,Math.max(0,num('inStoreFee')))/100;
+    const disc=Math.min(100,Math.max(0,num('inWebDisc')))/100;
+    const base=price*rate;
+    const payStore=base*(1+cardFee);
+    const payWeb=base*(1-disc)*(1+cardFee);
+    const feeStore=payStore*storeFee;
+    const netStore=payStore-feeStore;
+    const save=payStore-payWeb;
+    $('kStore').textContent=fmt(payStore);
+    $('kWeb').textContent=fmt(payWeb);
+    $('kSave').textContent=(save>=0?'+':'-')+fmt(Math.abs(save));
+    $('tbody').innerHTML=
+      '<tr><td><b>스토어 인앱 결제</b></td><td>'+fmt(payStore)+'</td><td>'+fmt(feeStore)+'</td><td>'+fmt(netStore)+'</td><td>수수료 '+(storeFee*100).toFixed(1)+'% 차감</td></tr>'+
+      '<tr><td><b>웹샵 직접 결제</b></td><td>'+fmt(payWeb)+'</td><td>-</td><td>'+fmt(payWeb)+'</td><td>할인 '+(disc*100).toFixed(1)+'% · PG 수수료 별도</td></tr>';
+    const fees=[storeFee*100,30,15,0];
+    const seen={};
+    $('feeRows').innerHTML=fees.filter(function(f){if(seen[f])return false;seen[f]=1;return true;}).map(function(f){
+      const cut=payStore*f/100;
+      return '<tr><td>'+(f===Math.round(storeFee*1000)/10&&f===Number($('inStoreFee').value)?'<b>'+f+'% (입력값)</b>':f+'%')+'</td><td>'+fmt(cut)+'</td><td>'+fmt(payStore-cut)+'</td></tr>';
+    }).join('');
+    let msg='';
+    if(price<=0||rate<=0){ msg='상품 가격과 환율을 입력하면 결과가 나옵니다.'; }
+    else{
+      const pct=payStore>0?save/payStore*100:0;
+      msg='외화 '+String(price)+' 기준 환산 <b>'+fmt(base)+'</b>. 웹샵 결제가 스토어 인앱 결제보다 <b>'+fmt(Math.abs(save))+'</b>('+(Math.round(pct*10)/10)+'%) '+(save>=0?'저렴':'비쌉니다')+' · 스토어 개발자 순수령은 같은 실결제액에서 수수료율 30%면 '+fmt(payStore*0.7)+', 15%면 '+fmt(payStore*0.85)+'입니다.';
+    }
+    $('resultBox').innerHTML=msg;
+  }
+  const rates={USD:1400,JPY:9.0,EUR:1600};
+  $('inCur').addEventListener('change',function(){
+    const c=$('inCur').value; if(rates[c]) $('inRate').value=rates[c]; calc();
+  });
+  ['inPrice','inRate','inCardFee','inStoreFee','inWebDisc'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc);});
+  Array.prototype.forEach.call(document.querySelectorAll('.preset'),function(b){
+    b.addEventListener('click',function(){
+      if(b.getAttribute('data-fee')!==null){$('inStoreFee').value=b.getAttribute('data-fee');}
+      if(b.getAttribute('data-rate')!==null){
+        $('inCur').value=b.getAttribute('data-cur');$('inRate').value=b.getAttribute('data-rate');$('inPrice').value=b.getAttribute('data-price');
+      }
+      calc();
+    });
+  });
+  calc();
+})();
+</script>
+</body></html>
